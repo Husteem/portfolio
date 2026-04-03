@@ -1,9 +1,9 @@
 import { GraduationCap, Award } from "lucide-react";
 
 const education = [
-  { title: "Bachelor's Degree", year: "2025 Graduate" },
+  { title: "Bachelor's Degree", year: "2026 Graduate" },
   { title: "Software Engineering — ALX", year: "" },
-  { title: "Solana Turbine Graduate — Q3 2025 Cohort", year: "" },
+  { title: "Solana Turbine Graduate — Q3 2026 Cohort", year: "" },
 ];
 
 const certifications = [

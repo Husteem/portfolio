@@ -5,7 +5,8 @@ const experienceCategories = [
     icon: Globe,
     title: "Ecosystem Contributions",
     items: [
-      "Graduate of Solana Turbine (Solana Foundation research program, Q3 2025)",
+      "Biz Developer at Bitunix Exchange",
+      "Graduate of Solana Turbine (Solana Foundation research program, Q3 2026)",
       "Member of Solana Collective and SuperteamDAO",
       "Top 10 Azel Developer (ICP US & Canada Hub)",
       "Contributor to ICP i-Code and World Hacker League",

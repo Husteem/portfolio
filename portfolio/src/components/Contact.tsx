@@ -1,4 +1,4 @@
-import { Mail, Github, Twitter, Linkedin } from "lucide-react";
+import { Mail, Github, Twitter, Linkedin, Calendar } from "lucide-react";
 
 const contactLinks = [
   {
@@ -12,6 +12,20 @@ const contactLinks = [
     label: "X (Twitter)",
     value: "@0xhusteem",
     href: "https://x.com/0xhusteem",
+  },
+  {
+    icon: Calendar,
+    label: "Book a Call",
+    value: "Calendly",
+    href: "#",
+    onClick: (e: any) => {
+      e.preventDefault();
+      // @ts-ignore
+      if (window.Calendly) {
+        // @ts-ignore
+        window.Calendly.initPopupWidget({ url: 'https://calendly.com/husteemah/30min' });
+      }
+    }
   },
   {
     icon: Github,
@@ -44,9 +58,10 @@ export function Contact() {
             <a
               key={index}
               href={link.href}
-              target={link.href.startsWith("mailto") ? undefined : "_blank"}
-              rel={link.href.startsWith("mailto") ? undefined : "noopener noreferrer"}
-              className="group flex items-center gap-4 p-4 rounded-lg border border-border bg-card card-hover"
+              onClick={link.onClick}
+              target={link.href.startsWith("http") ? "_blank" : undefined}
+              rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              className="group flex items-center gap-4 p-4 rounded-lg border border-border bg-card card-hover cursor-pointer"
             >
               <div className="p-2 rounded-md bg-secondary group-hover:bg-primary/10 transition-colors">
                 <link.icon size={20} className="text-primary" />

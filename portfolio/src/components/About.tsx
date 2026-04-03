@@ -15,7 +15,7 @@ export function About() {
         <p className="text-lg text-muted-foreground leading-relaxed">
           I'm a software engineer and blockchain researcher based in Kaduna, Nigeria. 
           My work spans multiple ecosystems, including Solana, ICP (Internet Computer), 
-          Ethereum, and other L1/L2 chains.
+          Ethereum, and other L1/L2 chains. Currently, I am a Biz Developer at Bitunix Exchange.
         </p>
 
         <div className="space-y-4">

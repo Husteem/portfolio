@@ -6,7 +6,7 @@ export function Footer() {
       <div className="max-w-4xl mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2025 Naim Hussain. All rights reserved.
+            © 2026 Naim Hussain. All rights reserved.
           </p>
           
           <div className="flex items-center gap-4">

@@ -1,5 +1,6 @@
 import { Github, Twitter, Linkedin, FileText, ArrowDown } from "lucide-react";
 import profileImage from "@/assets/profile.jpeg";
+import { motion } from "framer-motion";
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/Husteem", label: "GitHub" },
@@ -13,7 +14,12 @@ export function Hero() {
     <section className="min-h-screen flex flex-col items-center justify-center px-6 pt-20">
       <div className="max-w-3xl mx-auto text-center">
         {/* Profile Image */}
-        <div className="mb-8 animate-fade-in">
+        <motion.div 
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5 }}
+          className="mb-8"
+        >
           <div className="relative inline-block">
             <img
               src={profileImage}
@@ -22,22 +28,37 @@ export function Hero() {
             />
             <div className="absolute inset-0 rounded-full ring-2 ring-primary/20 ring-offset-4 ring-offset-background"></div>
           </div>
-        </div>
+        </motion.div>
 
         {/* Name */}
-        <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6 animate-fade-in-delay-1">
+        <motion.h1 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-4xl md:text-6xl font-bold tracking-tight mb-6"
+        >
           NAIM HUSSAIN
-        </h1>
+        </motion.h1>
 
         {/* Bio */}
-        <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-10 max-w-2xl mx-auto animate-fade-in-delay-2">
-          I build across blockchain and decentralized systems, with work spanning smart contracts, 
-          protocol research, and ecosystem development. I focus on projects that move real adoption 
-          and give contributors actual ownership.
-        </p>
+        <motion.p 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-10 max-w-2xl mx-auto"
+        >
+          I build across blockchain and decentralized systems, spanning smart contracts, 
+          protocol research, and ecosystem development.
+          I focus on projects that drive adoption and give contributors ownership.
+        </motion.p>
 
         {/* CTAs */}
-        <div className="flex flex-wrap items-center justify-center gap-4 mb-16 animate-fade-in-delay-3">
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.6 }}
+          className="flex flex-wrap items-center justify-center gap-4 mb-16"
+        >
           {socialLinks.map((link) => (
             <a
               key={link.label}
@@ -54,16 +75,19 @@ export function Hero() {
           <a href="#contact" className="btn-primary">
             Contact
           </a>
-        </div>
+        </motion.div>
 
         {/* Scroll Indicator */}
-        <a 
+        <motion.a 
           href="#about" 
-          className="inline-flex flex-col items-center text-muted-foreground hover:text-primary transition-colors animate-fade-in-delay-4"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1, delay: 1 }}
+          className="inline-flex flex-col items-center text-muted-foreground hover:text-primary transition-colors"
         >
           <span className="text-xs font-mono mb-2">scroll</span>
           <ArrowDown size={20} className="animate-bounce" />
-        </a>
+        </motion.a>
       </div>
     </section>
   );
